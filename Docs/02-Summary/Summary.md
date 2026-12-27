@@ -1,1 +1,4 @@
-# Summary
+### Summary
+
+Having already extracted the gem, two dwarves (controlled by the players) must traverse upwards through the layers of the dwarven mines to return the gem to the surface. The level will be tile-based with pixel art graphics and a unique design for each layer of the mines, taking up the width of the display and scrolling vertically as the players make their ascent. Players will be connected by a rope, limiting how far they can move away from one another, whilst also having to solve puzzles involving pressure plates, moving platforms, and timed doors. As well as this, the gem will be interactable – allowing for players to pick it up, use it to weigh down pressure plates, or throw it across gaps. There will not be any checkpoints, falling down or dropping the gem will result in players having to work to regain their lost progress. Both local co-op and single player will be supported, with single player using a character swapping mechanic. 
+
