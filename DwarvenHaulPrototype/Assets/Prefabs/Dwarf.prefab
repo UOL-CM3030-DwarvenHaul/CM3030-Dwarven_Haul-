@@ -12,7 +12,9 @@ GameObject:
   - component: {fileID: 5257699467699042322}
   - component: {fileID: 1536012128518881179}
   - component: {fileID: 8882917420230178694}
-  m_Layer: 0
+  - component: {fileID: 4417093826615520371}
+  - component: {fileID: 3920571846205713948}
+  m_Layer: 7
   m_Name: Dwarf
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -126,6 +128,35 @@ MonoBehaviour:
   m_DefaultActionMap: Player1
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
+--- !u!114 &4417093826615520371
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5646020777370896897}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f33c65e8b9f0425caf1be88cda7f54d7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Carrier
+  pickupRange: 1
+  holdOffset: {x: 0, y: 1}
+  putDownDistance: 0
+  throwHoldTime: 0.3
+  throwVelocity: {x: 10, y: 13}
+--- !u!114 &3920571846205713948
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5646020777370896897}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a373e95f399648849b1c69228a62dca6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Carriable
 --- !u!1 &7217471943189501063
 GameObject:
   m_ObjectHideFlags: 0
@@ -137,7 +168,7 @@ GameObject:
   - component: {fileID: 6779242076643272259}
   - component: {fileID: 1789765544816719222}
   - component: {fileID: 3585333983654052870}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Sprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
