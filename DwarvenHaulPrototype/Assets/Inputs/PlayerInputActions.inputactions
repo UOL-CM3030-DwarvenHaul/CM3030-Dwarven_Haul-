@@ -32,7 +32,7 @@
                     "id": "a111f48f-1f0a-406a-9551-610029e12ada",
                     "expectedControlType": "",
                     "processors": "",
-                    "interactions": "",
+                    "interactions": "Press(behavior=2)",
                     "initialStateCheck": false,
                     "priority": 0
                 }
@@ -125,7 +125,7 @@
                     "id": "7e7eb3ed-f0b1-41f6-82f9-54b3397db668",
                     "expectedControlType": "",
                     "processors": "",
-                    "interactions": "",
+                    "interactions": "Press(behavior=2)",
                     "initialStateCheck": false,
                     "priority": 0
                 }

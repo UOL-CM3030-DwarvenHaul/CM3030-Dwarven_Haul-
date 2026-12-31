@@ -45,6 +45,12 @@ public class PlayerController : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
     }
 
+    void OnDisable()
+    {
+        // Picked up mid-jump: that jump is over, otherwise the jump cut could shorten a throw
+        isJumping = false;
+    }
+
     void FixedUpdate()
     {
         // Order matters: ground state, then jump, then horizontal movement
@@ -132,11 +138,5 @@ public class PlayerController : MonoBehaviour
             rb.linearVelocityY *= jumpCutMultiplier;
             isJumping = false;
         }
-    }
-
-    void OnInteract(InputValue value)
-    {
-        // TODO: pick up / drop / throw objects (hold longer to throw further)
-        // TODO: reel player in, anchor yourself on ground
     }
 }
